@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Byte & Bite Bistro</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        width: 90%;
+        margin: auto;
+        background-color: #f8f8f8;
+      }
+
+      header {
+        text-align: center;
+      }
+
+      #header-img {
+        width: 100%;
+        max-height: 300px;
+        object-fit: cover;
+      }
+
+      nav h2 {
+        display: inline-block;
+        margin: 10px 20px;
+        color: #d35400;
+      }
+
+      section {
+        margin-top: 30px;
+        padding: 20px;
+        background-color: white;
+        border-radius: 10px;
+      }
+
+      article {
+        border-bottom: 1px solid #ddd;
+        padding: 15px 0;
+      }
+
+      article img {
+        width: 200px;
+        border-radius: 10px;
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 14px;
+      }
+
+      button, input[type="submit"] {
+        background-color: #d35400;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- HEADER -->
+    <header>
+      <img 
+        id="header-img" 
+        src="https://images.unsplash.com/photo-1555992336-03a23cdb3fba" 
+        alt="Restaurant food banner">
+
+      <h1>Byte & Bite Bistro</h1>
+
+      <nav>
+        <h2><a href="#menu">Menu</a></h2>
+        <h2><a href="#order-form">Order</a></h2>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+      <!-- MENU SECTION -->
+      <section id="menu">
+        <h2>Menu</h2>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1604908177522-402f3f0a1a1b" alt="Cheese Burger">
+          <h3>Classic Byte Burger</h3>
+          <p>
+            A juicy beef burger with cheese, lettuce, and special sauce.  
+            <i>$8.99</i>
+          </p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1605478052952-b6d3d7c1b3b2" alt="Pizza">
+          <h3>Code Crust Pizza</h3>
+          <p>
+            Thin-crust pizza with pepperoni and melted mozzarella.  
+            <i>$11.49</i>
+          </p>
+        </article>
+
+        <article>
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Pasta">
+          <h3>Debugging Alfredo</h3>
+          <p>
+            Creamy Alfredo pasta with garlic and parmesan.  
+            <i>$10.99</i>
+          </p>
+        </article>
+
+      </section>
+
+      <!-- ORDER FORM -->
+      <section id="order-form">
+        <h2>Place Your Order</h2>
+
+        <form>
+
+          <!-- Quantity Inputs -->
+          <label for="burger">Classic Byte Burger:</label>
+          <input type="number" id="burger" name="burger" min="0"><br><br>
+
+          <label for="pizza">Code Crust Pizza:</label>
+          <input type="number" id="pizza" name="pizza" min="0"><br><br>
+
+          <label for="pasta">Debugging Alfredo:</label>
+          <input type="number" id="pasta" name="pasta" min="0"><br><br>
+
+          <!-- Add-ons -->
+          <p><b>Add-ons:</b></p>
+
+          <label>
+            <input type="checkbox" name="addon" value="extra-cheese">
+            Extra Cheese
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="addon" value="fries">
+            Fries
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="addon" value="drink">
+            Soft Drink
+          </label><br><br>
+
+          <!-- Special Requests -->
+          <label for="requests">Special Requests:</label><br>
+          <textarea id="requests" name="requests" rows="4" cols="40"></textarea><br><br>
+
+          <!-- Submit -->
+          <input type="submit" value="Go To Checkout">
+
+        </form>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Made with love by Godwin</p>
+    </footer>
+
+  </body>
+</html>
